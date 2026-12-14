@@ -1970,7 +1970,7 @@ status: accepted
 
     # Personalize template README.md when initializing in place & prune template-only SVGs
     readme_p = graph_root / "README.md"
-    if readme_p.is_file() and read_text_lf(readme_p).lstrip().startswith("# aiDNA Base"):
+    if readme_p.is_file() and "# aiDNA Base" in read_text_lf(readme_p)[:120]:
         obs_bullet = (
             "- **Visual Viewer:** Open this folder in Obsidian (Restricted Mode — 0 plugins): "
             "[HOME.md](HOME.md), [what/canvas/graph_map.canvas](what/canvas/graph_map.canvas), "
