@@ -11,11 +11,14 @@ last_edited_by: aiDNA-Network
 
 # STATE — aiDNA Base Template
 
+> [!status] Active Handoff
+> Template ready (`v3.3.1`, `status: uninitialized`). Start at [how/missions/LAUNCH_onboarding.md](how/missions/LAUNCH_onboarding.md) or run `python3 how/tools/aidna.py init`.
+
 ## Now
 
-- **Template ready (`status: uninitialized`):** This repository is a clean `aiDNA-Network/aidna-base` v3.3.0 starter graph.
-- **Next step:** Open your AI coding agent (Claude Code, Antigravity, Codex, Cursor, or Gemini CLI) and say *"Initialize this aiDNA graph"*, or run `python3 how/tools/aidna.py init` directly.
-- **Obsidian ready:** Open this folder as an Obsidian vault right now — zero community plugins required (100% Restricted-Mode safe). Start from the pinned bookmarks (`HOME.md`, `graph_map.canvas`, `graph_index.base`).
+- **Template ready (`status: uninitialized`):** Clean `aiDNA-Network/aidna-base` v3.3.1 starter graph.
+- **Next step:** Open your AI agent (Claude Code, Antigravity, Codex, Cursor, or Gemini CLI) and say *"Initialize this aiDNA graph"*, or run `python3 how/tools/aidna.py init`.
+- **Obsidian ready:** Open this folder as a Restricted-Mode vault (0 plugins). Start from pinned bookmarks (`HOME.md`, `graph_map.canvas`, `graph_index.base`).
 
 ## Findings
 

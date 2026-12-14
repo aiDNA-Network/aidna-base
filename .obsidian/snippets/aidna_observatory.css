@@ -1,10 +1,10 @@
 /* aiDNA Observatory — Zero-Plugin Restricted-Mode Obsidian Styling
- * Dual dark/light registers, WCAG AA (>= 4.5:1) contrast in both modes,
- * native Triad folder tinting, and 4 semantic callouts. Zero external assets.
+ * Aligned to Portolan Observatory v1.3.0 (station-dark x science-light).
+ * WCAG AA (>= 4.5:1) verified in both registers. Zero external assets.
  * SPDX-License-Identifier: Apache-2.0
  */
 
-/* --- Dark Register (Obsidian Dark x Sovereign Plum) --- */
+/* --- Dark Register: station-dark --- */
 .theme-dark {
   --background-primary: #1d1a21;
   --background-primary-alt: #25212d;
@@ -18,8 +18,9 @@
   --text-faint: #9a8fba;
   --text-accent: #b185f2;
   --text-accent-hover: #d2a8ff;
-  --interactive-accent: #7c52c7;
-  --interactive-accent-hover: #6a40b5;
+  --text-on-accent: #141218;
+  --interactive-accent: #946ae0;
+  --interactive-accent-hover: #b185f2;
   --h1-color: #eae6ee;
   --h2-color: #eae6ee;
   --h3-color: #d2a8ff;
@@ -30,33 +31,44 @@
   --aidna-surface-raised: #2f2b33;
 }
 
-/* --- Light Register (Archival Paper x Sovereign Plum) --- */
+/* --- Light Register: science-light --- */
 .theme-light {
-  --background-primary: #f7f6f2;
-  --background-primary-alt: #efeee9;
-  --background-secondary: #eae8e1;
-  --background-secondary-alt: #e2dfd6;
-  --background-modifier-border: #cfc9dc;
-  --background-modifier-border-hover: #8e7db3;
-  --background-modifier-hover: #e6e2ef;
-  --text-normal: #1d1a24;
-  --text-muted: #4b455a;
-  --text-faint: #6c6480;
+  --background-primary: #fbfaf7;
+  --background-primary-alt: #f7f5f0;
+  --background-secondary: #f7f5f0;
+  --background-secondary-alt: #dfdbe4;
+  --background-modifier-border: #dfdbe4;
+  --background-modifier-border-hover: #ccc6d4;
+  --background-modifier-hover: #f7f5f0;
+  --text-normal: #17151c;
+  --text-muted: #564f61;
+  --text-faint: #564f61;
   --text-accent: #683b96;
   --text-accent-hover: #5930a8;
+  --text-on-accent: #ffffff;
   --interactive-accent: #683b96;
   --interactive-accent-hover: #5930a8;
-  --h1-color: #13161b;
-  --h2-color: #13161b;
-  --h3-color: #5930a8;
+  --h1-color: #17151c;
+  --h2-color: #17151c;
+  --h3-color: #683b96;
   --aidna-who: #683b96;
   --aidna-what: #0f5f8c;
-  --aidna-how: #1f6e43;
-  --aidna-gate: #8a560a;
+  --aidna-how: #14633a;
+  --aidna-gate: #7c4a03;
   --aidna-surface-raised: #ffffff;
 }
 
-/* --- Native Core File Explorer: Triad Folder Tinting --- */
+/* --- Native File Explorer: Triad Folder Tinting & Subtle Left Rail --- */
+.nav-folder-title[data-path="who"] {
+  border-left: 2px solid var(--aidna-who);
+}
+.nav-folder-title[data-path="what"] {
+  border-left: 2px solid var(--aidna-what);
+}
+.nav-folder-title[data-path="how"] {
+  border-left: 2px solid var(--aidna-how);
+}
+
 .nav-folder-title[data-path="who"] .nav-folder-title-content,
 .nav-folder-title[data-path^="who/"] .nav-folder-title-content {
   color: var(--aidna-who);
@@ -82,23 +94,25 @@
   font-weight: 600;
 }
 
-/* --- Tables & Hover Popovers --- */
+/* --- Tables, Core Bases & Hover Popovers --- */
 .markdown-rendered table {
   border-collapse: collapse;
   width: 100%;
   font-size: 0.92em;
 }
 
-.markdown-rendered th {
+.markdown-rendered th,
+.bases-thead,
+.bases-table-header {
   background-color: var(--aidna-surface-raised);
   color: var(--h1-color);
-  border: 1px solid var(--background-modifier-border);
-  text-align: left;
-  padding: 6px 10px;
+  border-color: var(--background-modifier-border);
 }
 
+.markdown-rendered th,
 .markdown-rendered td {
   border: 1px solid var(--background-modifier-border);
+  text-align: left;
   padding: 6px 10px;
 }
 
@@ -113,7 +127,16 @@
   border: 1px solid var(--background-modifier-border-hover);
 }
 
-/* --- Semantic aiDNA Callouts (AA-Compliant in Both Dark & Light Mode) --- */
+/* --- Four Semantic aiDNA Callouts (AA-Compliant, Zero Neon) --- */
+.callout[data-callout="decision"],
+.callout[data-callout="status"],
+.callout[data-callout="gate"],
+.callout[data-callout="context"] {
+  border: 1px solid var(--background-modifier-border);
+  border-left-width: 3px;
+  background-color: var(--background-primary-alt);
+}
+
 .theme-dark .callout[data-callout="decision"] {
   --callout-color: 177, 133, 242;
   --callout-icon: lucide-scale;
@@ -140,12 +163,12 @@
 }
 
 .theme-light .callout[data-callout="status"] {
-  --callout-color: 31, 110, 67;
+  --callout-color: 20, 99, 58;
   --callout-icon: lucide-activity;
 }
 
 .theme-light .callout[data-callout="gate"] {
-  --callout-color: 138, 86, 10;
+  --callout-color: 124, 74, 3;
   --callout-icon: lucide-shield-check;
 }
 

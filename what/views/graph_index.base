@@ -14,10 +14,16 @@ properties:
     displayName: Updated
   capability_tier:
     displayName: Tier
+  priority:
+    displayName: Priority
+  urgency:
+    displayName: Urgency
   from_graph:
     displayName: From
   to_graph:
     displayName: To
+  next_prompt:
+    displayName: Next Prompt
 
 views:
   - type: table
@@ -25,59 +31,124 @@ views:
     filters:
       and:
         - '!file.path.startsWith("how/sessions/history/")'
+    sort:
+      - property: updated
+        direction: DESC
+      - property: file.name
+        direction: ASC
     order:
       - file.name
       - type
       - status
       - updated
       - file.folder
+
   - type: table
-    name: Active & Planned Missions
+    name: Missions & Campaigns
     filters:
       and:
-        - type == "mission"
+        - 'type == "mission" || type == "campaign"'
         - '!file.path.startsWith("how/sessions/history/")'
-        - 'status == "active" || status == "planned"'
+    sort:
+      - property: status
+        direction: ASC
+      - property: updated
+        direction: DESC
+    order:
+      - file.name
+      - type
+      - status
+      - capability_tier
+      - updated
+
+  - type: table
+    name: Decisions (ADRs)
+    filters:
+      and:
+        - type == "decision"
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - status
+      - updated
+
+  - type: table
+    name: Sessions (Active & History)
+    filters:
+      and:
+        - type == "session"
+    sort:
+      - property: updated
+        direction: DESC
+      - property: file.name
+        direction: DESC
     order:
       - file.name
       - status
       - capability_tier
       - updated
-  - type: table
-    name: Architecture Decisions (ADRs)
-    filters:
-      and:
-        - type == "decision"
-    order:
-      - file.name
-      - status
-      - updated
-  - type: table
-    name: Knowledge & Context
-    filters:
-      and:
-        - type == "context"
-    order:
-      - file.name
-      - status
-      - updated
+
   - type: table
     name: Coordination Memos
     filters:
       and:
         - type == "coordination"
+    sort:
+      - property: updated
+        direction: DESC
     order:
       - file.name
       - from_graph
       - to_graph
+      - urgency
       - status
       - updated
+
   - type: table
-    name: Session History
+    name: Knowledge & Docs
     filters:
       and:
-        - type == "session"
+        - type == "context"
+    sort:
+      - property: file.folder
+        direction: ASC
+      - property: file.name
+        direction: ASC
     order:
       - file.name
       - status
+      - updated
+      - file.folder
+
+  - type: table
+    name: Backlog & Ideas
+    filters:
+      and:
+        - type == "idea"
+    sort:
+      - property: priority
+        direction: ASC
+      - property: updated
+        direction: DESC
+    order:
+      - file.name
+      - priority
+      - status
+      - updated
+
+  - type: table
+    name: Governance Control Plane
+    filters:
+      and:
+        - 'type == "governance" || type == "state" || type == "state_history" || type == "manifest"'
+    sort:
+      - property: file.path
+        direction: ASC
+    order:
+      - file.name
+      - type
+      - status
+      - next_prompt
       - updated

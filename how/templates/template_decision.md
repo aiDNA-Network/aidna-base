@@ -9,7 +9,7 @@ status: proposed
 # ADR-NNN: Short Decision Title
 
 > [!decision] Decision Summary
-> One-sentence statement of the accepted architecture or policy.
+> One-sentence statement of the proposed or accepted architecture or policy.
 
 ## Context
 
@@ -21,10 +21,17 @@ State the chosen architecture or policy in clear, testable terms.
 
 ## Alternatives Considered
 
-- **Option B (strongest counter-case):** Why it was not chosen and when to revisit it.
+- **Strongest counter-case:** Why it was not chosen and when to revisit it.
 
 ## Consequences
 
 - **Positive:**
 - **Tradeoffs / Risks:**
 - **Rollback:**
+
+## Ratification
+
+- **Ratifier:** `<named human operator — filled only on sign-off>`
+- **Gate:** `<ruling ID or PR/review link>`
+- **Date:** `<YYYY-MM-DD on acceptance>`
+- **Scope:** `<paths or policies bound by this decision>`

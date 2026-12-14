@@ -3,132 +3,168 @@
     {
       "id": "grp-root",
       "type": "group",
-      "x": -360,
-      "y": -320,
-      "width": 720,
-      "height": 240,
+      "x": -540,
+      "y": -340,
+      "width": 1080,
+      "height": 220,
       "color": "2",
-      "label": "1. Cold-Start Governance (Read First — Bounded Ceilings)"
+      "label": "Tier 1 — Cold-Start Governance (Bounded Ceilings)"
     },
     {
       "id": "n-agents",
       "type": "file",
       "file": "AGENTS.md",
-      "x": -330,
-      "y": -270,
-      "width": 200,
-      "height": 150
+      "x": -510,
+      "y": -285,
+      "width": 225,
+      "height": 135
     },
     {
       "id": "n-state",
       "type": "file",
       "file": "STATE.md",
-      "x": -100,
-      "y": -270,
-      "width": 200,
-      "height": 150
+      "x": -245,
+      "y": -285,
+      "width": 225,
+      "height": 135
     },
     {
       "id": "n-manifest",
       "type": "file",
       "file": "MANIFEST.md",
-      "x": 130,
-      "y": -270,
-      "width": 200,
-      "height": 150
+      "x": 20,
+      "y": -285,
+      "width": 225,
+      "height": 135
+    },
+    {
+      "id": "n-home",
+      "type": "file",
+      "file": "HOME.md",
+      "x": 285,
+      "y": -285,
+      "width": 225,
+      "height": 135
     },
     {
       "id": "grp-what",
       "type": "group",
-      "x": -560,
-      "y": 0,
-      "width": 340,
-      "height": 340,
+      "x": -540,
+      "y": -20,
+      "width": 320,
+      "height": 420,
       "color": "5",
-      "label": "what/ — Knowledge & Architecture"
+      "label": "what/ — Knowledge, Standard & Decisions"
     },
     {
       "id": "n-what-idx",
       "type": "file",
       "file": "what/AGENTS.md",
-      "x": -530,
-      "y": 40,
-      "width": 280,
-      "height": 120
+      "x": -510,
+      "y": 20,
+      "width": 260,
+      "height": 110
     },
     {
       "id": "n-standard",
       "type": "file",
       "file": "what/docs/aidna_standard_v3.md",
-      "x": -530,
-      "y": 190,
-      "width": 280,
-      "height": 120
+      "x": -510,
+      "y": 150,
+      "width": 260,
+      "height": 105
+    },
+    {
+      "id": "n-examples",
+      "type": "file",
+      "file": "what/docs/examples.md",
+      "x": -510,
+      "y": 275,
+      "width": 260,
+      "height": 105
     },
     {
       "id": "grp-how",
       "type": "group",
-      "x": -170,
-      "y": 0,
-      "width": 340,
-      "height": 340,
+      "x": -160,
+      "y": -20,
+      "width": 320,
+      "height": 420,
       "color": "4",
-      "label": "how/ — Workflows, Tools & Sessions"
+      "label": "how/ — Missions, Sessions & CLI"
     },
     {
       "id": "n-onboard",
       "type": "file",
       "file": "how/missions/LAUNCH_onboarding.md",
-      "x": -140,
-      "y": 40,
-      "width": 280,
-      "height": 120
+      "x": -130,
+      "y": 20,
+      "width": 260,
+      "height": 110
     },
     {
       "id": "n-how-idx",
       "type": "file",
       "file": "how/AGENTS.md",
-      "x": -140,
-      "y": 190,
-      "width": 280,
-      "height": 120
+      "x": -130,
+      "y": 150,
+      "width": 260,
+      "height": 105
+    },
+    {
+      "id": "n-session-tpl",
+      "type": "file",
+      "file": "how/templates/template_session.md",
+      "x": -130,
+      "y": 275,
+      "width": 260,
+      "height": 105
     },
     {
       "id": "grp-who",
       "type": "group",
       "x": 220,
-      "y": 0,
-      "width": 340,
-      "height": 340,
+      "y": -20,
+      "width": 320,
+      "height": 420,
       "color": "6",
-      "label": "who/ — Rulings & Network Federation"
+      "label": "who/ — Human Rulings & Federation"
     },
     {
       "id": "n-who-idx",
       "type": "file",
       "file": "who/AGENTS.md",
       "x": 250,
-      "y": 40,
-      "width": 280,
-      "height": 120
+      "y": 20,
+      "width": 260,
+      "height": 110
     },
     {
-      "id": "n-fed",
+      "id": "n-rulings",
       "type": "file",
-      "file": "who/federation/README.md",
+      "file": "who/governance/rulings.md",
       "x": 250,
-      "y": 190,
-      "width": 280,
-      "height": 120
+      "y": 150,
+      "width": 260,
+      "height": 105
+    },
+    {
+      "id": "n-peers",
+      "type": "file",
+      "file": "who/federation/peers.md",
+      "x": 250,
+      "y": 275,
+      "width": 260,
+      "height": 105
     },
     {
       "id": "n-note",
       "type": "text",
-      "x": -360,
-      "y": 380,
-      "width": 720,
-      "height": 100,
-      "text": "**Cold-Start Flow:** `AGENTS.md` -> `STATE.md` -> single `next_prompt:` stub -> load `what/`, `how/`, or `who/` on demand.\n**Verify anytime:** `python3 how/tools/aidna.py check`  |  **Sync graph colors:** `python3 how/tools/aidna.py obsidian-sync`"
+      "x": -540,
+      "y": 440,
+      "width": 1080,
+      "height": 105,
+      "text": "**Cold-Start Flow:** `AGENTS.md` -> `STATE.md` -> single `next_prompt:` stub -> load `what/`, `how/`, or `who/` on demand.\n**Daily CLI:** `aidna.py status --oneline` · `session start <label>` · `new adr|mission|memo <title>` · `session finish --next <stub>` · `obsidian-sync`"
     }
   ],
   "edges": [
@@ -143,31 +179,50 @@
     {
       "id": "e2",
       "fromNode": "n-state",
+      "fromSide": "right",
+      "toNode": "n-manifest",
+      "toSide": "left",
+      "label": "schema"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n-manifest",
+      "fromSide": "right",
+      "toNode": "n-home",
+      "toSide": "left",
+      "label": "generates"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n-agents",
+      "fromSide": "bottom",
+      "toNode": "n-what-idx",
+      "toSide": "top",
+      "label": "on-demand what/"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n-state",
       "fromSide": "bottom",
       "toNode": "n-onboard",
       "toSide": "top",
       "label": "2. next_prompt:"
     },
     {
-      "id": "e3",
-      "fromNode": "n-manifest",
-      "fromSide": "bottom",
-      "toNode": "n-what-idx",
-      "toSide": "top"
-    },
-    {
-      "id": "e4",
-      "fromNode": "n-manifest",
-      "fromSide": "bottom",
-      "toNode": "n-how-idx",
-      "toSide": "top"
-    },
-    {
-      "id": "e5",
+      "id": "e6",
       "fromNode": "n-manifest",
       "fromSide": "bottom",
       "toNode": "n-who-idx",
-      "toSide": "top"
+      "toSide": "top",
+      "label": "rulings & peers"
+    },
+    {
+      "id": "e7",
+      "fromNode": "n-onboard",
+      "fromSide": "bottom",
+      "toNode": "n-how-idx",
+      "toSide": "top",
+      "label": "workflows & CLI"
     }
   ]
 }

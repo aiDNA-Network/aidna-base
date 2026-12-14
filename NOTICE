@@ -4,7 +4,7 @@ Copyright 2026 aiDNA Network (https://aidna.network)
 Licensed under the Apache License, Version 2.0 (code, schemas, and CLI tools):
   https://www.apache.org/licenses/LICENSE-2.0
 
-Documentation and specification prose (`what/docs/`, `README.md`, `QUICKSTART.md`)
+Documentation, diagrams, and specification prose (`what/docs/`, `what/assets/`, `README.md`, `QUICKSTART.md`)
 are additionally available under Creative Commons Attribution 4.0 International (CC-BY-4.0):
   https://creativecommons.org/licenses/by/4.0/
 

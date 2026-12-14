@@ -8,6 +8,7 @@ status: uninitialized
 
 # Identity & Scope
 
+> [!context] Starter Identity
 > Replaced automatically when you run `python3 how/tools/aidna.py init` or complete [how/missions/LAUNCH_onboarding.md](../../how/missions/LAUNCH_onboarding.md).
 
 ## Purpose

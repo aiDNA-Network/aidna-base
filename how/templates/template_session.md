@@ -3,6 +3,7 @@ type: session
 title: "Session YYYY-MM-DD — Label"
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
+opened: "YYYY-MM-DDTHH:MM:SSZ"
 status: active
 capability_tier: builder
 write_fence: "<paths>"
@@ -21,13 +22,16 @@ write_fence: "<paths>"
 
 ## Verification (Measured)
 
-- `python3 how/tools/aidna.py check` -> `<rc 0 / output>`
+- `python3 how/tools/aidna.py check --strict` -> `<rc 0 / output>`
 - Tests run -> `<command & result>`
 
-## Deliberately Not Done / Open Risks
+> [!status] SITREP
+> - **Done:** `<completed deliverables>`
+> - **In progress:** `<none or exact item>`
+> - **Next:** `<how/missions/LAUNCH_*.md or none>`
+> - **Blockers:** `<none or exact blocker>`
+> - **Files touched:** `<comma-separated relative paths>`
 
-- `<honest record of deferred items or blockers>`
+## After-Action Review (AAR)
 
-## Next Prompt
-
-- Points to: `<how/missions/LAUNCH_*.md or none>`
+- **One-line AAR:** `<what worked, what surprised us, what to tune>`

@@ -20,7 +20,7 @@ An **aiDNA graph** is sovereign and local-first — it lives on your laptop, a p
    ```
 3. For public GitHub/forge references, cite an immutable tag or commit permalink:
    ```text
-   https://github.com/aiDNA-Network/aidna-base/blob/v3.3.0/what/docs/aidna_standard_v3.md
+   https://github.com/aiDNA-Network/aidna-base/blob/v3.3.1/what/docs/aidna_standard_v3.md
    ```
 
 ## 2. Worked Two-Graph Coordination Flow

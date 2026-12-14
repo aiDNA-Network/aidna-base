@@ -25,7 +25,6 @@ Paths this sitting is allowed to create or edit:
 - `<path-1>`
 - `<path-2>`
 
-## Acceptance Gate (RED -> GREEN)
-
-- [ ] Check demonstrated failing (RED) before fix, then passing (GREEN).
-- [ ] `python3 how/tools/aidna.py home` and `python3 how/tools/aidna.py check` return exit code `0`.
+> [!gate] Acceptance Gate (RED -> GREEN)
+> - Check demonstrated failing (RED) before fix, then passing (GREEN).
+> - `python3 how/tools/aidna.py session finish --next <stub-or-none> --summary "<milestone>"` returns exit code `0`.

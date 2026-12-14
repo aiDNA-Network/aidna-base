@@ -2,6 +2,9 @@
   "useMarkdownLinks": true,
   "newLinkFormat": "relative",
   "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "what/context",
+  "attachmentFolderPath": "what/assets",
   "propertiesInDocument": "visible",
   "defaultViewMode": "source",
   "livePreview": true,
@@ -13,6 +16,7 @@
   "userIgnoreFilters": [
     "how/sessions/history/",
     "how/tools/tests/",
+    "what/assets/",
     "state/",
     "__pycache__/",
     "node_modules/"

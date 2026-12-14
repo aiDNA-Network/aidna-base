@@ -36,7 +36,7 @@ python3 how/tools/aidna.py init \
 ```
 
 This single command:
-- Writes customized `AGENTS.md`, `CLAUDE.md` (`@AGENTS.md`), `MANIFEST.md`, `STATE.md`, `what/context/identity.md`, `what/decisions/adr_001_genesis.md`, and `how/missions/LAUNCH_s1.md`.
+- Writes customized `AGENTS.md`, `CLAUDE.md` & `GEMINI.md` (`@AGENTS.md`), `MANIFEST.md`, `STATE.md`, `README.md`, `what/context/identity.md`, `what/decisions/adr_001_genesis.md`, and `how/missions/LAUNCH_s1.md`.
 - Archives this onboarding stub into `how/sessions/history/`.
 - Syncs `.obsidian/graph-colorgroups.json` into gitignored `.obsidian/graph.json`.
 - Regenerates `HOME.md` and runs `aidna.py check`.
@@ -48,5 +48,5 @@ This single command:
    git config core.hooksPath how/tools/hooks
    python3 how/tools/aidna.py doctor
    ```
-2. Summarize the initialized graph, show `aidna.py check` output (`0 errors`), remind the operator to personalize `README.md` (and `LICENSE`/`NOTICE` if they chose a license other than `Apache-2.0`), and offer to create the initial clean commit (`git add -A && git commit -m "Initialize <Name> aiDNA graph"`).
+2. Summarize the initialized graph, show `aidna.py check` output (`0 errors`), remind the operator to personalize `README.md` (and `LICENSE`/`NOTICE` if they chose a license other than `Apache-2.0`), and offer to create the initial clean commit (`git add -A && git commit -s -m "Initialize <Name> aiDNA graph"`).
 3. Remind the operator they can open the folder directly in **Obsidian** (Restricted Mode — 0 plugins needed) to explore `HOME.md`, `graph_map.canvas`, and `graph_index.base`.

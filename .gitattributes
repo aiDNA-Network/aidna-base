@@ -7,4 +7,5 @@ how/tools/hooks/pre-push text eol=lf
 *.canvas text eol=lf
 *.base text eol=lf
 *.css text eol=lf
+*.svg text eol=lf
 *.yml text eol=lf

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Context Rot vs Bounded Cold-Start Compounding (dark mode)">
+  <rect x="1" y="1" width="958" height="438" rx="14" fill="#100e14" stroke="#3a334a" stroke-width="1.5"/>
+  <g stroke="#443b52" stroke-width="1.2" fill="none"><path d="M16,26 V16 H26"/><path d="M934,16 H944 V26"/><path d="M16,414 V424 H26"/><path d="M934,424 H944 V414"/></g>
+
+  <!-- Top Eyebrow -->
+  <text x="36" y="40" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2" fill="#b185f2">WHY BOUNDED CONTEXT MATTERS</text>
+  <text x="924" y="40" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#eae6ee">Models converge. Owned context compounds.</text>
+  <line x1="36" y1="52" x2="924" y2="52" stroke="#3a334a" stroke-width="1"/>
+
+  <!-- LEFT PANEL: Context Rot -->
+  <rect x="36" y="70" width="424" height="332" rx="10" fill="#141218" stroke="#3a334a" stroke-width="1.2"/>
+  <text x="56" y="98" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#e89b94">AD-HOC WORKSPACE · CONTEXT ROT</text>
+  <text x="440" y="98" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">UNBOUNDED</text>
+
+  <!-- Left Chart Area: x=86..428, y=120..312 -->
+  <rect x="86" y="120" width="342" height="72" fill="#2c1b1d"/>
+  <text x="98" y="142" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#e89b94">DRIFT &amp; CONTRADICTION ZONE</text>
+  <g stroke="#3a334a" stroke-width="1">
+    <line x1="86" y1="120" x2="86" y2="312"/>
+    <line x1="86" y1="312" x2="428" y2="312"/>
+    <line x1="86" y1="192" x2="428" y2="192" stroke-dasharray="4 4"/>
+    <line x1="86" y1="252" x2="428" y2="252" stroke-dasharray="4 4"/>
+  </g>
+  <text x="78" y="132" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">40K+</text>
+  <text x="78" y="196" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">20K</text>
+  <text x="78" y="256" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">10K</text>
+  <text x="78" y="314" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">0</text>
+  <text x="86" y="332" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">Day 1</text>
+  <text x="257" y="332" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">Session 25</text>
+  <text x="428" y="332" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">Session 50</text>
+
+  <!-- Ascending rot curve -->
+  <path d="M92,292 C145,286 195,256 248,218 C302,180 356,144 422,126" fill="none" stroke="#d4736c" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="194" cy="256" r="4.5" fill="#d4736c"/>
+  <circle cx="308" cy="176" r="4.5" fill="#d4736c"/>
+  <circle cx="422" cy="126" r="4.5" fill="#d4736c"/>
+
+  <text x="206" y="274" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#b6acc2">Bloated prompt files</text>
+  <text x="316" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#b6acc2">Stale rules</text>
+
+  <!-- Left takeaway box -->
+  <rect x="56" y="348" width="384" height="38" rx="6" fill="#1d1a21" stroke="#3a334a" stroke-width="1"/>
+  <text x="248" y="372" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b6acc2">Every sitting wastes tokens re-reading decaying history.</text>
+
+  <!-- RIGHT PANEL: Bounded Cold-Start + Compounding Knowledge -->
+  <rect x="480" y="70" width="444" height="332" rx="10" fill="#141218" stroke="#443b52" stroke-width="1.2"/>
+  <rect x="480" y="70" width="444" height="3" rx="1.5" fill="#946ae0"/>
+  <text x="500" y="98" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#8fe0a6">aiDNA GRAPH · BOUNDED &amp; COMPOUNDING</text>
+  <text x="904" y="98" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#b185f2">ENFORCED</text>
+
+  <!-- Right Chart Area: x=536..896, y=120..312 -->
+  <g stroke="#3a334a" stroke-width="1">
+    <line x1="536" y1="120" x2="536" y2="312"/>
+    <line x1="536" y1="312" x2="896" y2="312"/>
+    <line x1="536" y1="192" x2="896" y2="192" stroke-dasharray="4 4"/>
+    <line x1="536" y1="252" x2="896" y2="252" stroke-dasharray="4 4"/>
+  </g>
+  <!-- Hard ceiling line at 20K -->
+  <line x1="536" y1="192" x2="896" y2="192" stroke="#5d4d7a" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="528" y="132" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">High</text>
+  <text x="528" y="196" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">Cap</text>
+  <text x="528" y="284" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#8fe0a6">~4.5K</text>
+  <text x="536" y="332" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">Model A</text>
+  <text x="716" y="332" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">Model B</text>
+  <text x="896" y="332" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">Model C</text>
+
+  <!-- Compounding Owned Context curve (Plum) -->
+  <path d="M542,296 C610,276 680,236 746,192 C800,156 846,136 890,126" fill="none" stroke="#b185f2" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="890" cy="126" r="4.5" fill="#b185f2"/>
+  <text x="554" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#b185f2">Owned knowledge &amp; ADRs</text>
+  <text x="554" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#b6acc2">Compounds on-demand (unbounded)</text>
+
+  <!-- Flat Bounded Cold-Start line with sawtooth graduation ticks (Mint) -->
+  <path d="M542,282 L616,272 L620,284 L700,270 L704,284 L786,271 L790,284 L890,276" fill="none" stroke="#8fe0a6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="620" cy="284" r="3.5" fill="#8fe0a6"/>
+  <circle cx="704" cy="284" r="3.5" fill="#8fe0a6"/>
+  <circle cx="790" cy="284" r="3.5" fill="#8fe0a6"/>
+  <text x="550" y="303" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#8fe0a6">Cold-start load (graduated verbatim &gt; 6 KB)</text>
+
+  <!-- Right takeaway box -->
+  <rect x="500" y="348" width="404" height="38" rx="6" fill="#1d1a21" stroke="#3a334a" stroke-width="1"/>
+  <text x="702" y="372" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#eae6ee">Swap models anytime; cold-start stays flat while value grows.</text>
+</svg>

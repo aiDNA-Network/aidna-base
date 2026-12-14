@@ -1,3 +1,4 @@
 # CHANGELOG — aiDNA Base Template
 
-- 2026-12-14 — Initial public release of `aiDNA-Network/aidna-base` (Standard v3.3.0, portable stdlib `aidna.py` CLI, multi-harness `AGENTS.md`/`CLAUDE.md`/`.agents/skills/`, 4-question onboarding, `< 25 KB` zero-plugin Obsidian viewer).
+- 2026-12-14 — Initial public release of `aiDNA-Network/aidna-base` (Standard v3.3.0, portable stdlib `aidna.py` CLI, multi-harness `AGENTS.md`/`CLAUDE.md`/`GEMINI.md`/`.agents/skills/`, 4-question onboarding, `< 25 KB` zero-plugin Obsidian viewer).
+- 2026-12-14 — Release `v3.3.1`: everyday CLI workflows (`status`, `session start/finish/list`, `new adr|mission|memo|idea|campaign|ruling`, `pin` peer-alias lookup, `close --refresh-home`), stricter `check` (image/SVG embeds, untracked secret scan, canvas edges & duplicate IDs, `.base` YAML syntax, recursive bookmarks, `YYYY-MM-DD` & `superseded_by:` guards), expanded self-contained Public Standard v3.3.1 + worked examples + Obsidian guide, Portolan Observatory v1.3.0 aligned CSS + zero-crossing Canvas + 8-view Base, dual-theme architecture blueprint SVGs, and 23 fork-safe cross-platform RED-before-GREEN tests.

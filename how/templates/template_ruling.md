@@ -8,6 +8,7 @@ status: proposed
 
 # Ruling Proposal — `<Topic>`
 
-> Present <= 4 decisions. Recommended option first, strongest counter-case beside it. Wait for human confirmation before logging a row in `who/governance/rulings.md`.
+> [!gate] Human Operator Decision Required (<= 4 Options)
+> Agents draft; only a named human operator records an accepted row in `who/governance/rulings.md`. Present recommended option first, strongest counter-case beside it.
 
 1. **Question 1:** **Recommended option** / Strongest counter-case.

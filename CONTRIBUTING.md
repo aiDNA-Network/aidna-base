@@ -6,7 +6,7 @@ Thank you for helping advance collaborative, interoperable context generation fo
 
 1. **Keep the core lean and portable:**
    - Zero external runtime dependencies in `how/tools/aidna.py` (Python 3 standard library only).
-   - Zero OS-specific shell assumptions (must pass CI on both Linux and macOS).
+   - Zero OS-specific shell assumptions (must pass CI on Linux, macOS, and Windows).
    - Keep `.obsidian/` strictly `< 25 KB`, **0 community plugins**, and 100% Restricted-Mode safe.
 2. **Prove every check RED before GREEN:**
    - Any new validation rule or CLI behavior in `how/tools/aidna.py` must include a unit test in `how/tools/tests/test_aidna.py` that demonstrates the failure case before passing.

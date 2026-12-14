@@ -1,34 +1,66 @@
 {
   "items": [
     {
-      "type": "file",
+      "type": "group",
       "ctime": 1765737600000,
-      "path": "HOME.md",
-      "title": "HOME — Live Status Card"
+      "title": "Start Here",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1765737601000,
+          "path": "HOME.md",
+          "title": "HOME — Live Control Plane"
+        },
+        {
+          "type": "file",
+          "ctime": 1765737602000,
+          "path": "STATE.md",
+          "title": "STATE — Current Truth"
+        },
+        {
+          "type": "file",
+          "ctime": 1765737603000,
+          "path": "what/canvas/graph_map.canvas",
+          "title": "Visual Architecture Map"
+        },
+        {
+          "type": "file",
+          "ctime": 1765737604000,
+          "path": "what/views/graph_index.base",
+          "title": "Live Graph Index (8 Views)"
+        },
+        {
+          "type": "file",
+          "ctime": 1765737605000,
+          "path": "AGENTS.md",
+          "title": "AGENTS — Agent Router"
+        }
+      ]
     },
     {
-      "type": "file",
-      "ctime": 1765737601000,
-      "path": "STATE.md",
-      "title": "STATE — Current Truth"
-    },
-    {
-      "type": "file",
-      "ctime": 1765737602000,
-      "path": "what/canvas/graph_map.canvas",
-      "title": "Visual Architecture Map"
-    },
-    {
-      "type": "file",
-      "ctime": 1765737603000,
-      "path": "what/views/graph_index.base",
-      "title": "Live Graph Index (Base)"
-    },
-    {
-      "type": "file",
-      "ctime": 1765737604000,
-      "path": "AGENTS.md",
-      "title": "AGENTS — Agent Router"
+      "type": "group",
+      "ctime": 1765737610000,
+      "title": "Reference & Guides",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1765737611000,
+          "path": "what/docs/aidna_standard_v3.md",
+          "title": "aiDNA Public Standard v3.3.1"
+        },
+        {
+          "type": "file",
+          "ctime": 1765737612000,
+          "path": "what/docs/examples.md",
+          "title": "Worked Examples (CoralAtlas)"
+        },
+        {
+          "type": "file",
+          "ctime": 1765737613000,
+          "path": "what/docs/obsidian_guide.md",
+          "title": "Obsidian Viewer Guide"
+        }
+      ]
     }
   ]
 }

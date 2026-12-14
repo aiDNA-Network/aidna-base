@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="aiDNA Sovereign Privacy Airlock and Three Access Modes (dark mode)">
+  <defs>
+    <pattern id="airlock_hatch_dark" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#443b52" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="518" rx="14" fill="#100e14" stroke="#3a334a" stroke-width="1.5"/>
+  <g stroke="#443b52" stroke-width="1.2" fill="none"><path d="M16,26 V16 H26"/><path d="M934,16 H944 V26"/><path d="M16,494 V504 H26"/><path d="M934,504 H944 V494"/></g>
+
+  <!-- Top Eyebrow -->
+  <text x="36" y="40" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2" fill="#b185f2">SOVEREIGNTY &amp; FEDERATION ARCHITECTURE</text>
+  <text x="924" y="40" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#eae6ee">Keep your data private. Share only what you choose.</text>
+  <line x1="36" y1="52" x2="924" y2="52" stroke="#3a334a" stroke-width="1"/>
+
+  <!-- LEFT ZONE: Local Sovereign Vault -->
+  <rect x="36" y="72" width="272" height="390" rx="10" fill="#141218" stroke="#443b52" stroke-width="1.3"/>
+  <rect x="36" y="72" width="272" height="4" rx="2" fill="#946ae0"/>
+  <text x="54" y="100" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#eae6ee">LOCAL SOVEREIGN VAULT</text>
+  <text x="54" y="118" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">Laptop · Private Git · Forgejo</text>
+
+  <!-- Triad stack inside vault -->
+  <rect x="54" y="134" width="236" height="44" rx="7" fill="#1d1a21" stroke="#3a334a" stroke-width="1"/>
+  <rect x="54" y="134" width="4" height="44" rx="2" fill="#64d2ff"/>
+  <text x="70" y="153" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#64d2ff">what/</text>
+  <text x="122" y="153" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#eae6ee">Domain Knowledge</text>
+  <text x="70" y="170" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">GREEN public · AMBER private</text>
+
+  <rect x="54" y="188" width="236" height="44" rx="7" fill="#1d1a21" stroke="#3a334a" stroke-width="1"/>
+  <rect x="54" y="188" width="4" height="44" rx="2" fill="#8fe0a6"/>
+  <text x="70" y="207" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#8fe0a6">how/</text>
+  <text x="114" y="207" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#eae6ee">Local Execution &amp; CLI</text>
+  <text x="70" y="224" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">aidna.py + pre-push gitleaks</text>
+
+  <rect x="54" y="242" width="236" height="44" rx="7" fill="#1d1a21" stroke="#3a334a" stroke-width="1"/>
+  <rect x="54" y="242" width="4" height="44" rx="2" fill="#d2a8ff"/>
+  <text x="70" y="261" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#d2a8ff">who/</text>
+  <text x="114" y="261" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#eae6ee">Rulings &amp; Peers</text>
+  <text x="70" y="278" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">rulings.md · coordination/</text>
+
+  <!-- RED tier box (never leaves) -->
+  <rect x="54" y="302" width="236" height="58" rx="7" fill="#2c1b1d" stroke="#d4736c" stroke-width="1"/>
+  <text x="68" y="324" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e89b94">RED TIER · NEVER IN GIT</text>
+  <text x="68" y="344" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#cbc1d5">Secrets, API keys, regulated PII</text>
+
+  <!-- ONE-AMBER HUMAN RELEASE GATE (sole amber in diagram) -->
+  <rect x="54" y="376" width="236" height="68" rx="8" fill="#e0af68"/>
+  <text x="172" y="401" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#141218">HUMAN RELEASE GATE</text>
+  <text x="172" y="420" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#141218">Explicit operator approval</text>
+  <text x="172" y="435" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#141218">before any outbound push or grant</text>
+
+  <!-- CENTER BARRIER: 45-deg Hatched Privacy Airlock -->
+  <rect x="334" y="72" width="66" height="390" rx="8" fill="url(#airlock_hatch_dark)" stroke="#443b52" stroke-width="1.3"/>
+  <rect x="342" y="362" width="50" height="90" rx="6" fill="#100e14" stroke="#3a334a" stroke-width="1"/>
+  <text x="367" y="407" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#eae6ee" transform="rotate(-90 367 407)">AIRLOCK</text>
+
+  <!-- Three Transit Rails crossing the Airlock (Solid = Live, Dashed = In Build) -->
+  <!-- Rail 1: Mode 1 LIVE (Solid Mint) -->
+  <line x1="308" y1="122" x2="430" y2="122" stroke="#8fe0a6" stroke-width="2.6"/>
+  <polygon points="434,122 424,116 424,128" fill="#8fe0a6"/>
+
+  <!-- Rail 2: Mode 2 IN BUILD (Dashed Plum) -->
+  <line x1="308" y1="226" x2="430" y2="226" stroke="#b185f2" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <polygon points="434,226 424,220 424,232" fill="#b185f2"/>
+
+  <!-- Rail 3: Mode 3 IN BUILD (Dashed Cyan, bidirectional) -->
+  <line x1="314" y1="330" x2="430" y2="330" stroke="#64d2ff" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <polygon points="434,330 424,324 424,336" fill="#64d2ff"/>
+  <polygon points="310,330 320,324 320,336" fill="#64d2ff"/>
+
+  <!-- RIGHT ZONE: Three Access Modes + Header-Only Notary -->
+  <!-- Mode 1 Card (SOLID = LIVE) -->
+  <rect x="438" y="72" width="486" height="96" rx="10" fill="#1d1a21" stroke="#3c7a57" stroke-width="1.5"/>
+  <text x="458" y="100" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#eae6ee">MODE 1 · Open Pull (Commons)</text>
+  <rect x="836" y="82" width="70" height="24" rx="5" fill="#192b22" stroke="#3c7a57" stroke-width="1"/>
+  <text x="871" y="98" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#8fe0a6">LIVE</text>
+  <text x="458" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#cbc1d5">Public SPDX git repos cited via immutable SHA/tag pointers.</text>
+  <text x="458" y="148" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#8fe0a6">aidna.py pin &lt;peer&gt; &lt;path&gt;  -&gt;  peer/path @ sha7  (never copied)</text>
+
+  <!-- Mode 2 Card (DASHED = IN BUILD) -->
+  <rect x="438" y="180" width="486" height="92" rx="10" fill="#1d1a21" stroke="#5d4d7a" stroke-width="1.3" stroke-dasharray="6 5"/>
+  <text x="458" y="208" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#eae6ee">MODE 2 · Licensed / Bilateral Pull</text>
+  <rect x="818" y="190" width="88" height="24" rx="5" fill="#25212d" stroke="#5d4d7a" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="862" y="206" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#b185f2">IN BUILD</text>
+  <text x="458" y="232" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#b6acc2">Scoped read access governed by dual-signed grants between named</text>
+  <text x="458" y="252" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#b6acc2">graph owners. Private repos stay private; revocable anytime.</text>
+
+  <!-- Mode 3 Card (DASHED = IN BUILD) -->
+  <rect x="438" y="284" width="486" height="92" rx="10" fill="#1d1a21" stroke="#64d2ff" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="458" y="312" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#eae6ee">MODE 3 · Mediated Work Request</text>
+  <rect x="818" y="294" width="88" height="24" rx="5" fill="#25212d" stroke="#64d2ff" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="862" y="310" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#64d2ff">IN BUILD</text>
+  <text x="458" y="336" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#b6acc2">Task crosses the airlock and executes locally inside the data owner's</text>
+  <text x="458" y="356" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#b6acc2">vault. Raw records never leave — only the verified answer returns.</text>
+
+  <!-- Notary Strip (DASHED = IN BUILD) -->
+  <rect x="438" y="388" width="486" height="74" rx="10" fill="#141218" stroke="#443b52" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="458" y="414" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#b185f2">PUBLIC NOTARY LAYER  (HEADER-ONLY · IN BUILD)</text>
+  <text x="458" y="438" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#cbc1d5">Stamps cryptographic headers &amp; provenance digests — never your content.</text>
+
+  <!-- Footer Legend: Solid vs Dashed Truth Grammar -->
+  <line x1="36" y1="478" x2="924" y2="478" stroke="#3a334a" stroke-width="1"/>
+  <line x1="36" y1="499" x2="72" y2="499" stroke="#8fe0a6" stroke-width="2.6"/>
+  <text x="82" y="503" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cbc1d5">Solid = Live (v3.3.1)</text>
+  <line x1="276" y1="499" x2="312" y2="499" stroke="#b185f2" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <text x="322" y="503" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#b6acc2">Dashed = In build (Exchange)</text>
+  <text x="924" y="503" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">UNTRUSTED INGRESS · VERIFY FIRST</text>
+</svg>

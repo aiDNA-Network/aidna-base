@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="aiDNA Context Graph Anatomy (dark mode)">
+  <rect x="1" y="1" width="958" height="538" rx="14" fill="#100e14" stroke="#3a334a" stroke-width="1.5"/>
+  <g stroke="#443b52" stroke-width="1.2" fill="none"><path d="M16,26 V16 H26"/><path d="M934,16 H944 V26"/><path d="M16,514 V524 H26"/><path d="M934,524 H944 V514"/></g>
+
+  <!-- Top Eyebrow -->
+  <text x="36" y="42" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2" fill="#b185f2">AIDNA STANDARD v3.3.1  ·  CONTEXT GRAPH ANATOMY</text>
+  <text x="924" y="42" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#b6acc2">BOUNDED COLD-START · TRIAD ARCHITECTURE</text>
+  <line x1="36" y1="54" x2="924" y2="54" stroke="#3a334a" stroke-width="1"/>
+
+  <!-- Left Panel: Tier 1 Cold-Start Governance -->
+  <rect x="36" y="74" width="286" height="392" rx="10" fill="#141218" stroke="#443b52" stroke-width="1.2"/>
+  <rect x="36" y="74" width="286" height="4" rx="2" fill="#946ae0"/>
+  <text x="54" y="102" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#b185f2">COLD-START ROOT</text>
+  <rect x="234" y="86" width="72" height="22" rx="4" fill="#192b22" stroke="#3c7a57" stroke-width="1"/>
+  <text x="270" y="101" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#8fe0a6">~4.5 KB</text>
+
+  <!-- Spine line between Root cards -->
+  <line x1="68" y1="158" x2="68" y2="412" stroke="#5d4d7a" stroke-width="1.5"/>
+
+  <!-- Card 1: AGENTS.md -->
+  <rect x="54" y="120" width="252" height="72" rx="8" fill="#1d1a21" stroke="#3a334a" stroke-width="1.2"/>
+  <circle cx="68" cy="142" r="5" fill="#946ae0"/>
+  <text x="82" y="146" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#eae6ee">AGENTS.md</text>
+  <text x="294" y="146" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">&lt;= 12 KB</text>
+  <text x="82" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b6acc2">Canonical router · CLAUDE / GEMINI</text>
+  <text x="82" y="184" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#b185f2">@AGENTS.md single source</text>
+
+  <!-- Card 2: STATE.md -->
+  <rect x="54" y="206" width="252" height="74" rx="8" fill="#1d1a21" stroke="#3a334a" stroke-width="1.2"/>
+  <circle cx="68" cy="228" r="5" fill="#8fe0a6"/>
+  <text x="82" y="232" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#eae6ee">STATE.md</text>
+  <text x="294" y="232" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">&lt;= 8 KB</text>
+  <text x="82" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b6acc2">Current truth + 1 next_prompt:</text>
+  <text x="82" y="270" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a8fba">Graduates verbatim &gt; 6 KB</text>
+
+  <!-- Card 3: MANIFEST.md -->
+  <rect x="54" y="294" width="252" height="68" rx="8" fill="#1d1a21" stroke="#3a334a" stroke-width="1.2"/>
+  <circle cx="68" cy="316" r="5" fill="#64d2ff"/>
+  <text x="82" y="320" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#eae6ee">MANIFEST.md</text>
+  <text x="294" y="320" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">&lt;= 6 KB</text>
+  <text x="82" y="342" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b6acc2">Profile, license, root exceptions</text>
+
+  <!-- Card 4: HOME.md -->
+  <rect x="54" y="376" width="252" height="72" rx="8" fill="#1d1a21" stroke="#3a334a" stroke-width="1.2"/>
+  <circle cx="68" cy="398" r="5" fill="#5d4d7a"/>
+  <text x="82" y="402" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#eae6ee">HOME.md</text>
+  <text x="294" y="402" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">generated</text>
+  <text x="82" y="423" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b6acc2">Deterministic SHA-256 card</text>
+  <text x="82" y="439" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">aidna.py home --check</text>
+
+  <!-- Connector Curves from Root to Triad -->
+  <g fill="none" stroke-width="1.8">
+    <path d="M322,160 C356,160 356,136 392,136" stroke="#64d2ff"/>
+    <path d="M322,268 C356,268 356,270 392,270" stroke="#8fe0a6"/>
+    <path d="M322,380 C356,380 356,404 392,404" stroke="#d2a8ff"/>
+  </g>
+  <circle cx="392" cy="136" r="4" fill="#64d2ff"/>
+  <circle cx="392" cy="270" r="4" fill="#8fe0a6"/>
+  <circle cx="392" cy="404" r="4" fill="#d2a8ff"/>
+
+  <!-- Vertical connector label -->
+  <text x="357" y="218" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">load</text>
+  <text x="357" y="234" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">on</text>
+  <text x="357" y="250" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">demand</text>
+
+  <!-- Chamber 1: what/ -->
+  <rect x="396" y="74" width="528" height="122" rx="10" fill="#1d1a21" stroke="#3a334a" stroke-width="1.2"/>
+  <rect x="396" y="74" width="5" height="122" rx="2" fill="#64d2ff"/>
+  <text x="418" y="102" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#64d2ff">what/</text>
+  <text x="480" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eae6ee">Knowledge, Architecture &amp; Visual Maps</text>
+  <text x="906" y="102" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">TIER 3 · ON-DEMAND</text>
+  <text x="418" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#b6acc2">Durable domain truth, ontology, ADRs, Standard v3.3.1, and visual views.</text>
+  <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12">
+    <rect x="418" y="142" width="146" height="28" rx="5" fill="#25212d" stroke="#3a334a" stroke-width="1"/>
+    <text x="491" y="160" text-anchor="middle" fill="#cbc1d5">context · ontology</text>
+    <rect x="574" y="142" width="144" height="28" rx="5" fill="#25212d" stroke="#3a334a" stroke-width="1"/>
+    <text x="646" y="160" text-anchor="middle" fill="#cbc1d5">decisions/adr_NNN</text>
+    <rect x="728" y="142" width="178" height="28" rx="5" fill="#25212d" stroke="#3a334a" stroke-width="1"/>
+    <text x="817" y="160" text-anchor="middle" fill="#cbc1d5">canvas + 8-view .base</text>
+  </g>
+
+  <!-- Chamber 2: how/ -->
+  <rect x="396" y="209" width="528" height="122" rx="10" fill="#1d1a21" stroke="#3a334a" stroke-width="1.2"/>
+  <rect x="396" y="209" width="5" height="122" rx="2" fill="#8fe0a6"/>
+  <text x="418" y="237" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#8fe0a6">how/</text>
+  <text x="470" y="237" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eae6ee">Operations, Tools &amp; Single-Writer Sessions</text>
+  <text x="906" y="237" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#9a8fba">TIER 2 · AT-TASK</text>
+  <text x="418" y="261" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#b6acc2">Zero-dependency CLI, launch stubs, write-fence locks, and secret hooks.</text>
+  <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12">
+    <rect x="418" y="277" width="144" height="28" rx="5" fill="#25212d" stroke="#3a334a" stroke-width="1"/>
+    <text x="490" y="295" text-anchor="middle" fill="#cbc1d5">tools/aidna.py</text>
+    <rect x="572" y="277" width="166" height="28" rx="5" fill="#25212d" stroke="#3a334a" stroke-width="1"/>
+    <text x="655" y="295" text-anchor="middle" fill="#cbc1d5">sessions (max 1)</text>
+    <rect x="748" y="277" width="158" height="28" rx="5" fill="#25212d" stroke="#3a334a" stroke-width="1"/>
+    <text x="827" y="295" text-anchor="middle" fill="#cbc1d5">missions · templates</text>
+  </g>
+
+  <!-- Chamber 3: who/ (with ONE-AMBER Human Gate!) -->
+  <rect x="396" y="344" width="528" height="122" rx="10" fill="#1d1a21" stroke="#3a334a" stroke-width="1.2"/>
+  <rect x="396" y="344" width="5" height="122" rx="2" fill="#d2a8ff"/>
+  <text x="418" y="372" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#d2a8ff">who/</text>
+  <text x="470" y="372" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eae6ee">Human Governance &amp; Network Federation</text>
+  <text x="418" y="396" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#b6acc2">Rulings ledger, staged coordination memos, and pinned peer pointers.</text>
+  <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12">
+    <rect x="418" y="412" width="142" height="28" rx="5" fill="#25212d" stroke="#3a334a" stroke-width="1"/>
+    <text x="489" y="430" text-anchor="middle" fill="#cbc1d5">governance/rulings</text>
+    <rect x="570" y="412" width="148" height="28" rx="5" fill="#25212d" stroke="#3a334a" stroke-width="1"/>
+    <text x="644" y="430" text-anchor="middle" fill="#cbc1d5">peers.md (@ sha7)</text>
+  </g>
+
+  <!-- ONE-AMBER HUMAN RATIFICATION GATE (sole amber in diagram) -->
+  <rect x="728" y="406" width="178" height="40" rx="7" fill="#e0af68"/>
+  <text x="817" y="424" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#141218">HUMAN SIGN-OFF</text>
+  <text x="817" y="439" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#141218">Agents draft · Humans ratify</text>
+
+  <!-- Footer Strip -->
+  <line x1="36" y1="486" x2="924" y2="486" stroke="#3a334a" stroke-width="1"/>
+  <text x="36" y="512" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#b6acc2">HARNESSES: Claude · Antigravity · Codex · Cursor · Windsurf · Gemini</text>
+  <text x="924" y="512" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#8fe0a6">0-PLUGIN OBSIDIAN · STDLIB PYTHON</text>
+</svg>
