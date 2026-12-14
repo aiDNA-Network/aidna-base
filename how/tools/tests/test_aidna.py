@@ -9,23 +9,49 @@ SPDX-License-Identifier: Apache-2.0
 
 from __future__ import annotations
 
+import contextlib
 import json
+import os
+import shutil
+import stat
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from typing import Iterator
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 CLI = REPO_ROOT / "how" / "tools" / "aidna.py"
 
 
+def _rm_readonly(func, path, _exc_info) -> None:
+    try:
+        os.chmod(path, stat.S_IWRITE | stat.S_IREAD)
+        func(path)
+    except OSError:
+        pass
+
+
+@contextlib.contextmanager
+def clean_tempdir() -> Iterator[Path]:
+    td = Path(tempfile.mkdtemp(prefix="aidna_test_"))
+    try:
+        yield td
+    finally:
+        shutil.rmtree(td, onerror=_rm_readonly)
+
+
 def run_cli(*args: str, cwd: Path | None = None) -> subprocess.CompletedProcess[str]:
+    env = dict(os.environ, PYTHONUTF8="1")
     return subprocess.run(
         [sys.executable, str(CLI), *args],
         cwd=str(cwd or REPO_ROOT),
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
+        env=env,
         check=False,
     )
 
@@ -106,7 +132,7 @@ class AidnaCLITests(unittest.TestCase):
         self.assertEqual(h.returncode, 0, h.stdout + h.stderr)
 
     def test_02_red_ceiling_exceeded(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g = make_synthetic_graph(Path(td) / "g")
             write_lf(g / "STATE.md", "---\ntype: state\nstatus: active\nnext_prompt: none\n---\n\n" + ("x" * 9000))
             r = run_cli("check", "--root", str(g))
@@ -114,7 +140,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertIn("ceiling exceeded: STATE.md", r.stdout)
 
     def test_03_red_invalid_or_missing_frontmatter_vocab(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g = make_synthetic_graph(Path(td) / "g")
             write_lf(g / "what" / "context" / "bad_vocab.md", "---\ntype: banana\nstatus: vibes\n---\n# Bad\n")
             write_lf(g / "what" / "context" / "no_fm.md", "# Missing frontmatter\n")
@@ -125,7 +151,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertIn("frontmatter missing in `what/context/no_fm.md`", r.stdout)
 
     def test_04_red_path_traversal_and_broken_links_but_obsidian_spaces_green(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g = make_synthetic_graph(Path(td) / "g")
             write_lf(g / "what" / "context" / "Meeting Notes.md", "---\ntype: context\nstatus: active\n---\n# Notes\n")
             write_lf(
@@ -151,7 +177,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertIn("broken link", r_bad.stdout)
 
     def test_05_red_active_session_lock_in_check_and_close(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g = make_synthetic_graph(Path(td) / "g")
             run_cli("home", "--root", str(g))
             act = g / "how" / "sessions" / "active"
@@ -167,7 +193,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertIn("collision lock violated", rc_chk.stdout)
 
     def test_06_red_unexpected_root_entry_and_broken_canvas(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g = make_synthetic_graph(Path(td) / "g")
             write_lf(g / "random_dump.txt", "oops\n")
             write_lf(
@@ -180,7 +206,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertIn("broken canvas node file", r.stdout)
 
     def test_07_red_tracked_obsidian_and_secrets_and_env(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g = make_synthetic_graph(Path(td) / "g")
             subprocess.run(["git", "-C", str(g), "init", "-q"], check=True)
             write_lf(g / ".obsidian" / "graph.json", '{"scale": 1.0}\n')
@@ -197,7 +223,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertIn("secret hygiene: `github_pat`", r.stdout)
 
     def test_08_init_bare_updates_canvas_and_agents_and_guards_overwrite(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g_bare = Path(td) / "bare"
             g_bare.mkdir()
             r = run_cli(
@@ -238,7 +264,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertIn("already initialized", r_again.stderr)
 
     def test_09_init_embedded_into_real_software_repo_and_embedded_secret_scan(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             app_repo = Path(td) / "my-app"
             write_lf(app_repo / "src" / "app.py", "print('hello')\n")
             write_lf(app_repo / "README.md", "# My App\n")
@@ -266,7 +292,7 @@ class AidnaCLITests(unittest.TestCase):
 
             # Running bundled embedded CLI from software repo root with NO --root flag must auto-detect .agentic/
             emb_cli = app_repo / ".agentic" / "how" / "tools" / "aidna.py"
-            r_auto = subprocess.run([sys.executable, str(emb_cli), "check"], cwd=str(app_repo), capture_output=True, text=True)
+            r_auto = subprocess.run([sys.executable, str(emb_cli), "check"], cwd=str(app_repo), capture_output=True, text=True, encoding="utf-8", errors="replace")
             self.assertEqual(r_auto.returncode, 0, r_auto.stdout + r_auto.stderr)
 
             # Secret tracked inside .agentic/ MUST be caught even though .git lives in parent app_repo!
@@ -275,12 +301,12 @@ class AidnaCLITests(unittest.TestCase):
                 "---\ntype: context\nstatus: active\n---\nKey: " + "AKIA" + "1234567890ABCDEF\n",
             )
             subprocess.run(["git", "-C", str(app_repo), "add", ".agentic/what/context/secret.md"], check=True)
-            r_sec = subprocess.run([sys.executable, str(emb_cli), "check"], cwd=str(app_repo), capture_output=True, text=True)
+            r_sec = subprocess.run([sys.executable, str(emb_cli), "check"], cwd=str(app_repo), capture_output=True, text=True, encoding="utf-8", errors="replace")
             self.assertNotEqual(r_sec.returncode, 0)
             self.assertIn("secret hygiene: `aws_access_key`", r_sec.stdout)
 
     def test_10_graduate_preserves_subbullets_and_auto_detects_order(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g = make_synthetic_graph(Path(td) / "grad")
             # Chronological (oldest-first) with indented sub-bullet on newest item
             bullets = "\n".join(
@@ -304,7 +330,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertIn("detail for 1", hist)
 
     def test_11_obsidian_sync_preserves_user_scale(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             g = make_synthetic_graph(Path(td) / "obs")
             gp = g / ".obsidian" / "graph.json"
             write_lf(gp, json.dumps({"scale": 0.42, "linkDistance": 210}))
@@ -316,7 +342,7 @@ class AidnaCLITests(unittest.TestCase):
             self.assertEqual(len(merged["colorGroups"]), 3)
 
     def test_12_federation_pin_command(self) -> None:
-        with tempfile.TemporaryDirectory() as td:
+        with clean_tempdir() as td:
             peer = make_synthetic_graph(Path(td) / "PeerGraph")
             subprocess.run(["git", "-C", str(peer), "init", "-q"], check=True)
             subprocess.run(["git", "-C", str(peer), "config", "user.name", "Test"], check=True)

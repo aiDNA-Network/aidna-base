@@ -371,7 +371,7 @@ def cmd_check(args: argparse.Namespace) -> int:
             errors.append("STATE.md missing `next_prompt:` in frontmatter")
         elif next_p.lower() != "none" and not next_p.lower().startswith("none:"):
             np_obj = Path(next_p)
-            if np_obj.is_absolute():
+            if np_obj.is_absolute() or next_p.startswith(("/", "\\")):
                 errors.append(f"STATE.md next_prompt must be relative, not absolute: `{next_p}`")
             else:
                 target = root / np_obj
@@ -462,7 +462,7 @@ def cmd_check(args: argparse.Namespace) -> int:
                     if not target_path or "<" in target_path or ">" in target_path:
                         continue
                     tp_obj = Path(target_path)
-                    if tp_obj.is_absolute():
+                    if tp_obj.is_absolute() or target_path.startswith(("/", "\\")):
                         errors.append(f"link security: absolute path in {rel_str}:{lineno} -> `{raw_target}`")
                         continue
                     resolved = (p.parent / tp_obj).resolve()
@@ -1458,6 +1458,12 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            try:
+                stream.reconfigure(encoding="utf-8", errors="replace")
+            except OSError:
+                pass
     parser = build_parser()
     args = parser.parse_args(argv)
     return int(args.func(args))
