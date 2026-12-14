@@ -1,0 +1,11 @@
+{
+  "theme": "system",
+  "accentColor": "#7c52c7",
+  "interfaceFontFamily": "Atkinson Hyperlegible Next, Inter, system-ui, -apple-system, sans-serif",
+  "textFontFamily": "Atkinson Hyperlegible Next, Inter, system-ui, -apple-system, sans-serif",
+  "monospaceFontFamily": "JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace",
+  "baseFontSize": 15,
+  "enabledCssSnippets": [
+    "aidna_observatory"
+  ]
+}

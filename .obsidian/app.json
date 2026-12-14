@@ -1,0 +1,20 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "alwaysUpdateLinks": true,
+  "propertiesInDocument": "visible",
+  "defaultViewMode": "source",
+  "livePreview": true,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showLineNumber": true,
+  "strictLineBreaks": false,
+  "readableLineLength": true,
+  "userIgnoreFilters": [
+    "how/sessions/history/",
+    "how/tools/tests/",
+    "state/",
+    "__pycache__/",
+    "node_modules/"
+  ]
+}

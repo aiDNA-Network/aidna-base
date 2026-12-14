@@ -1,0 +1,173 @@
+{
+  "nodes": [
+    {
+      "id": "grp-root",
+      "type": "group",
+      "x": -360,
+      "y": -320,
+      "width": 720,
+      "height": 240,
+      "color": "2",
+      "label": "1. Cold-Start Governance (Read First — Bounded Ceilings)"
+    },
+    {
+      "id": "n-agents",
+      "type": "file",
+      "file": "AGENTS.md",
+      "x": -330,
+      "y": -270,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "id": "n-state",
+      "type": "file",
+      "file": "STATE.md",
+      "x": -100,
+      "y": -270,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "id": "n-manifest",
+      "type": "file",
+      "file": "MANIFEST.md",
+      "x": 130,
+      "y": -270,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "id": "grp-what",
+      "type": "group",
+      "x": -560,
+      "y": 0,
+      "width": 340,
+      "height": 340,
+      "color": "5",
+      "label": "what/ — Knowledge & Architecture"
+    },
+    {
+      "id": "n-what-idx",
+      "type": "file",
+      "file": "what/AGENTS.md",
+      "x": -530,
+      "y": 40,
+      "width": 280,
+      "height": 120
+    },
+    {
+      "id": "n-standard",
+      "type": "file",
+      "file": "what/docs/aidna_standard_v3.md",
+      "x": -530,
+      "y": 190,
+      "width": 280,
+      "height": 120
+    },
+    {
+      "id": "grp-how",
+      "type": "group",
+      "x": -170,
+      "y": 0,
+      "width": 340,
+      "height": 340,
+      "color": "4",
+      "label": "how/ — Workflows, Tools & Sessions"
+    },
+    {
+      "id": "n-onboard",
+      "type": "file",
+      "file": "how/missions/LAUNCH_onboarding.md",
+      "x": -140,
+      "y": 40,
+      "width": 280,
+      "height": 120
+    },
+    {
+      "id": "n-how-idx",
+      "type": "file",
+      "file": "how/AGENTS.md",
+      "x": -140,
+      "y": 190,
+      "width": 280,
+      "height": 120
+    },
+    {
+      "id": "grp-who",
+      "type": "group",
+      "x": 220,
+      "y": 0,
+      "width": 340,
+      "height": 340,
+      "color": "6",
+      "label": "who/ — Rulings & Network Federation"
+    },
+    {
+      "id": "n-who-idx",
+      "type": "file",
+      "file": "who/AGENTS.md",
+      "x": 250,
+      "y": 40,
+      "width": 280,
+      "height": 120
+    },
+    {
+      "id": "n-fed",
+      "type": "file",
+      "file": "who/federation/README.md",
+      "x": 250,
+      "y": 190,
+      "width": 280,
+      "height": 120
+    },
+    {
+      "id": "n-note",
+      "type": "text",
+      "x": -360,
+      "y": 380,
+      "width": 720,
+      "height": 100,
+      "text": "**Cold-Start Flow:** `AGENTS.md` -> `STATE.md` -> single `next_prompt:` stub -> load `what/`, `how/`, or `who/` on demand.\n**Verify anytime:** `python3 how/tools/aidna.py check`  |  **Sync graph colors:** `python3 how/tools/aidna.py obsidian-sync`"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "n-agents",
+      "fromSide": "right",
+      "toNode": "n-state",
+      "toSide": "left",
+      "label": "1. read state"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n-state",
+      "fromSide": "bottom",
+      "toNode": "n-onboard",
+      "toSide": "top",
+      "label": "2. next_prompt:"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n-manifest",
+      "fromSide": "bottom",
+      "toNode": "n-what-idx",
+      "toSide": "top"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n-manifest",
+      "fromSide": "bottom",
+      "toNode": "n-how-idx",
+      "toSide": "top"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n-manifest",
+      "fromSide": "bottom",
+      "toNode": "n-who-idx",
+      "toSide": "top"
+    }
+  ]
+}

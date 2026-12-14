@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1765737600000,
+      "path": "HOME.md",
+      "title": "HOME — Live Status Card"
+    },
+    {
+      "type": "file",
+      "ctime": 1765737601000,
+      "path": "STATE.md",
+      "title": "STATE — Current Truth"
+    },
+    {
+      "type": "file",
+      "ctime": 1765737602000,
+      "path": "what/canvas/graph_map.canvas",
+      "title": "Visual Architecture Map"
+    },
+    {
+      "type": "file",
+      "ctime": 1765737603000,
+      "path": "what/views/graph_index.base",
+      "title": "Live Graph Index (Base)"
+    },
+    {
+      "type": "file",
+      "ctime": 1765737604000,
+      "path": "AGENTS.md",
+      "title": "AGENTS — Agent Router"
+    }
+  ]
+}

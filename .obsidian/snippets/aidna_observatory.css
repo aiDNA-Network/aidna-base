@@ -1,0 +1,161 @@
+/* aiDNA Observatory — Zero-Plugin Restricted-Mode Obsidian Styling
+ * Dual dark/light registers, WCAG AA (>= 4.5:1) contrast in both modes,
+ * native Triad folder tinting, and 4 semantic callouts. Zero external assets.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/* --- Dark Register (Obsidian Dark x Sovereign Plum) --- */
+.theme-dark {
+  --background-primary: #1d1a21;
+  --background-primary-alt: #25212d;
+  --background-secondary: #141218;
+  --background-secondary-alt: #100e14;
+  --background-modifier-border: #3a334a;
+  --background-modifier-border-hover: #5d4d7a;
+  --background-modifier-hover: #25212d;
+  --text-normal: #cbc1d5;
+  --text-muted: #b6acc2;
+  --text-faint: #9a8fba;
+  --text-accent: #b185f2;
+  --text-accent-hover: #d2a8ff;
+  --interactive-accent: #7c52c7;
+  --interactive-accent-hover: #6a40b5;
+  --h1-color: #eae6ee;
+  --h2-color: #eae6ee;
+  --h3-color: #d2a8ff;
+  --aidna-who: #d2a8ff;
+  --aidna-what: #64d2ff;
+  --aidna-how: #8fe0a6;
+  --aidna-gate: #e0af68;
+  --aidna-surface-raised: #2f2b33;
+}
+
+/* --- Light Register (Archival Paper x Sovereign Plum) --- */
+.theme-light {
+  --background-primary: #f7f6f2;
+  --background-primary-alt: #efeee9;
+  --background-secondary: #eae8e1;
+  --background-secondary-alt: #e2dfd6;
+  --background-modifier-border: #cfc9dc;
+  --background-modifier-border-hover: #8e7db3;
+  --background-modifier-hover: #e6e2ef;
+  --text-normal: #1d1a24;
+  --text-muted: #4b455a;
+  --text-faint: #6c6480;
+  --text-accent: #683b96;
+  --text-accent-hover: #5930a8;
+  --interactive-accent: #683b96;
+  --interactive-accent-hover: #5930a8;
+  --h1-color: #13161b;
+  --h2-color: #13161b;
+  --h3-color: #5930a8;
+  --aidna-who: #683b96;
+  --aidna-what: #0f5f8c;
+  --aidna-how: #1f6e43;
+  --aidna-gate: #8a560a;
+  --aidna-surface-raised: #ffffff;
+}
+
+/* --- Native Core File Explorer: Triad Folder Tinting --- */
+.nav-folder-title[data-path="who"] .nav-folder-title-content,
+.nav-folder-title[data-path^="who/"] .nav-folder-title-content {
+  color: var(--aidna-who);
+  font-weight: 600;
+}
+
+.nav-folder-title[data-path="what"] .nav-folder-title-content,
+.nav-folder-title[data-path^="what/"] .nav-folder-title-content {
+  color: var(--aidna-what);
+  font-weight: 600;
+}
+
+.nav-folder-title[data-path="how"] .nav-folder-title-content,
+.nav-folder-title[data-path^="how/"] .nav-folder-title-content {
+  color: var(--aidna-how);
+  font-weight: 600;
+}
+
+.nav-file-title[data-path="AGENTS.md"] .nav-file-title-content,
+.nav-file-title[data-path="STATE.md"] .nav-file-title-content,
+.nav-file-title[data-path="MANIFEST.md"] .nav-file-title-content,
+.nav-file-title[data-path="HOME.md"] .nav-file-title-content {
+  font-weight: 600;
+}
+
+/* --- Tables & Hover Popovers --- */
+.markdown-rendered table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92em;
+}
+
+.markdown-rendered th {
+  background-color: var(--aidna-surface-raised);
+  color: var(--h1-color);
+  border: 1px solid var(--background-modifier-border);
+  text-align: left;
+  padding: 6px 10px;
+}
+
+.markdown-rendered td {
+  border: 1px solid var(--background-modifier-border);
+  padding: 6px 10px;
+}
+
+.markdown-rendered tbody tr:nth-child(even) {
+  background-color: var(--background-primary-alt);
+}
+
+.popover.hover-popover {
+  min-width: 480px;
+  max-width: 680px;
+  max-height: 520px;
+  border: 1px solid var(--background-modifier-border-hover);
+}
+
+/* --- Semantic aiDNA Callouts (AA-Compliant in Both Dark & Light Mode) --- */
+.theme-dark .callout[data-callout="decision"] {
+  --callout-color: 177, 133, 242;
+  --callout-icon: lucide-scale;
+}
+
+.theme-dark .callout[data-callout="status"] {
+  --callout-color: 143, 224, 166;
+  --callout-icon: lucide-activity;
+}
+
+.theme-dark .callout[data-callout="gate"] {
+  --callout-color: 224, 175, 104;
+  --callout-icon: lucide-shield-check;
+}
+
+.theme-dark .callout[data-callout="context"] {
+  --callout-color: 100, 210, 255;
+  --callout-icon: lucide-compass;
+}
+
+.theme-light .callout[data-callout="decision"] {
+  --callout-color: 104, 59, 150;
+  --callout-icon: lucide-scale;
+}
+
+.theme-light .callout[data-callout="status"] {
+  --callout-color: 31, 110, 67;
+  --callout-icon: lucide-activity;
+}
+
+.theme-light .callout[data-callout="gate"] {
+  --callout-color: 138, 86, 10;
+  --callout-icon: lucide-shield-check;
+}
+
+.theme-light .callout[data-callout="context"] {
+  --callout-color: 15, 95, 140;
+  --callout-icon: lucide-compass;
+}
+
+/* --- Note-Pane Typography Floor (Never Inflates Sidebars) --- */
+.markdown-preview-view,
+.markdown-source-view {
+  font-size: max(12px, var(--font-text-size));
+}

@@ -1,0 +1,9 @@
+.git/
+state/
+.venv/
+__pycache__/
+node_modules/
+.pytest_cache/
+how/tools/tests/
+.github/
+.DS_Store

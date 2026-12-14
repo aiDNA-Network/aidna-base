@@ -1,0 +1,14 @@
+{
+  "app:toggle-left-sidebar": [
+    { "modifiers": ["Mod", "Shift"], "key": "B" }
+  ],
+  "app:toggle-right-sidebar": [
+    { "modifiers": ["Mod", "Alt"], "key": "B" }
+  ],
+  "editor:toggle-fold": [
+    { "modifiers": ["Mod", "Shift"], "key": "[" }
+  ],
+  "graph:open": [
+    { "modifiers": ["Mod", "Shift"], "key": "G" }
+  ]
+}

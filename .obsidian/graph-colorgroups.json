@@ -1,0 +1,28 @@
+{
+  "description": "Declarative aiDNA Triad color groups synced into gitignored .obsidian/graph.json via `python3 how/tools/aidna.py obsidian-sync`.",
+  "defaults": {
+    "showArrow": true,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "showTags": false,
+    "showAttachments": false
+  },
+  "colorGroups": [
+    {
+      "query": "path:who/",
+      "color": { "a": 1, "rgb": 13805823 }
+    },
+    {
+      "query": "path:what/",
+      "color": { "a": 1, "rgb": 6607615 }
+    },
+    {
+      "query": "path:how/",
+      "color": { "a": 1, "rgb": 9429158 }
+    },
+    {
+      "query": "path:/^(AGENTS|STATE|MANIFEST|HOME)\\.md$/",
+      "color": { "a": 1, "rgb": 9726688 }
+    }
+  ]
+}

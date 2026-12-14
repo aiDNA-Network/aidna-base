@@ -1,0 +1,21 @@
+# Class-4 runtime & scratch state (never tracked)
+state/
+
+# Volatile per-device Obsidian state (prevents git churn on open)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/cache
+
+# OS & Python artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local environment secrets (never tracked)
+.env
+.env.*
+!.env.example

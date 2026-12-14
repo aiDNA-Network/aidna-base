@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.sh text eol=lf
+how/tools/hooks/pre-push text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.canvas text eol=lf
+*.base text eol=lf
+*.css text eol=lf
+*.yml text eol=lf

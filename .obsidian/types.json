@@ -1,0 +1,15 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "type": "text",
+    "status": "text",
+    "created": "date",
+    "updated": "date",
+    "capability_tier": "text",
+    "next_prompt": "text",
+    "from_graph": "text",
+    "to_graph": "text"
+  }
+}
